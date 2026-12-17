@@ -41,7 +41,7 @@
 **Descrizione:** Framework Microsoft necessario per molte applicazioni Windows.
 ---
 
-### 🪟 Rufus 
+### 💻 Rufus 
 **Percorso:** `/installers/Rufus.exe`
 **Descrizione:** Indinspensabile per flashare SD e chiavette.
 
