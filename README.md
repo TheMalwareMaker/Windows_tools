@@ -1,53 +1,53 @@
 ## 📦 Elenco dei Setup
 
 ### 🛡️ Malwarebytes
-**Percorso:** `/installers/MBSetup.exe`  
-**Descrizione:** Anti‑malware affidabile per la rimozione di spyware, adware e minacce comuni.
+* **Percorso:** `/installers/MBSetup.exe`
+* **Descrizione:** Anti‑malware affidabile per la rimozione di spyware, adware e minacce comuni.
 
 ---
 
 ### 🧰 Glary Utilities
-**Percorso:** https://www.glarysoft.com/glary-utilities/download/
-**Descrizione:** Suite di ottimizzazione per Windows con strumenti di pulizia e manutenzione.
+* **Percorso:** [Download Ufficiale Glarysoft](https://glarysoft.com)
+* **Descrizione:** Suite di ottimizzazione per Windows con strumenti di pulizia e manutenzione (v6.52.0.56).
 
 ---
 
 ### 🖥️ 7-Zip
-**Percorso:** `/installers/7zip.exe`  
-**Descrizione:** Utility di compressione open‑source per ZIP, RAR, 7z e altri formati.
+* **Percorso:** `/installers/7zip.exe`
+* **Descrizione:** Utility di compressione open‑source per ZIP, RAR, 7z e altri formati.
 
 ---
 
 ### 🌐 Google Chrome
-**Percorso:** `/installers/ChromeSetup.exe`  
-**Descrizione:** Browser web veloce e stabile, utile per test e navigazione quotidiana.
+* **Percorso:** `/installers/ChromeSetup.exe`
+* **Descrizione:** Browser web veloce e stabile, utile per test e navigazione quotidiana.
 
 ---
 
 ### 🎮 DirectX Runtime
-**Percorso:** `/installers/directx_redist.exe`  
-**Descrizione:** Pacchetto runtime necessario per giochi e applicazioni multimediali.
+* **Percorso:** `/installers/directx_redist.exe`
+* **Descrizione:** Pacchetto runtime necessario per giochi e applicazioni multimediali.
 
 ---
 
 ### 🛠️ Visual C++ Redistributable
-**Percorso:** `/installers/vcredist_x64.exe`  
-**Descrizione:** Librerie richieste da molti programmi Windows per funzionare correttamente.
+* **Percorso:** `/installers/vcredist_x64.exe`
+* **Descrizione:** Librerie richieste da molti programmi Windows per funzionare correttamente.
 
 ---
 
-### 🪟 .NET Framework / .NET Runtime 
-**Percorso:** https://dotnet.microsoft.com/it-it/download/dotnet/10.0 
-**Descrizione:** Framework Microsoft necessario per molte applicazioni Windows. 
+### 🪟 .NET 10.0 Desktop Runtime
+* **Percorso:** [Download Ufficiale Microsoft .NET 10.0](https://microsoft.com)
+* **Descrizione:** Framework Microsoft necessario per eseguire applicazioni desktop Windows (v10.0.16).
 
 ---
 
-### 💻 Rufus 
-**Percorso:** `/installers/Rufus.exe`
-**Descrizione:** Indinspensabile per flashare SD e chiavette.
+### 💻 Rufus
+* **Percorso:** `/installers/Rufus.exe`
+* **Descrizione:** Indispensabile per flashare schede SD e creare chiavette USB avviabili.
 
 ---
 
-### 💻 CCleaner x32-bit 
-**Percorso:** `/installers/cc_setup546.exe`
-**Descrizione:** Il migliore per la pulizia e il mantenimento del PC.
+### 🧹 CCleaner (x32-bit)
+* **Percorso:** `/installers/cc_setup546.exe`
+* **Descrizione:** Utility per la pulizia dei file temporanei e il mantenimento del PC.
