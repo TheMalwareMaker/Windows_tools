@@ -39,9 +39,15 @@
 ### 🪟 .NET Framework / .NET Runtime
 **Percorso:** https://dotnet.microsoft.com/it-it/download/dotnet/10.0
 **Descrizione:** Framework Microsoft necessario per molte applicazioni Windows.
+
 ---
 
 ### 💻 Rufus 
 **Percorso:** `/installers/Rufus.exe`
 **Descrizione:** Indinspensabile per flashare SD e chiavette.
 
+---
+
+### 💻 CCleaner x32-bit 
+**Percorso:** `/installers/cc_setup546.exe`
+**Descrizione:** Il migliore per la pulizia e il mantenimento del PC.
