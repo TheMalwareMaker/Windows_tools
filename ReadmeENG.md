@@ -44,3 +44,9 @@
 ### 💻 Rufus 
 **Path:** `/installers/Rufus.exe`
 **Description:** Essential tool for flashing SD cards and USB drives.
+
+---
+
+### 💻 CCleaner x32-bit 
+**Percorso:** `/installers/cc_setup546.exe`
+**Descrizione:** The best for cleaning and manteniance.
