@@ -36,9 +36,9 @@
 
 ---
 
-### 🪟 .NET Framework / .NET Runtime
-**Percorso:** https://dotnet.microsoft.com/it-it/download/dotnet/10.0
-**Descrizione:** Framework Microsoft necessario per molte applicazioni Windows.
+### 🪟 .NET Framework / .NET Runtime 
+**Percorso:** https://dotnet.microsoft.com/it-it/download/dotnet/10.0 
+**Descrizione:** Framework Microsoft necessario per molte applicazioni Windows. 
 
 ---
 
