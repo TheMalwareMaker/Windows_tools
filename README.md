@@ -1,4 +1,8 @@
 ## 📦 Elenco dei Setup
+![Static Badge](https://img.shields.io/badge/README_language-Italian-green?color=green) ![Static Badge](https://img.shields.io/badge/Original-Repo-blue?logo=github&color=blue&cacheSeconds=github.com%2Fsussybakaman14) ![Static Badge](https://img.shields.io/badge/Modified_In-24%2F12%2F2026.17%3A18-red?logo=clock&color=red&cacheSeconds=github.com%2Fsussybakaman14)
+
+
+
 
 ### 🛡️ Malwarebytes
 * **Percorso:** `/installers/MBSetup.exe`
